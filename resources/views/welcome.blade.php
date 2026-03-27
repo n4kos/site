@@ -36,6 +36,8 @@
                 </div>
             @endif
 
+            
+
             <div class="max-w-6xl mx-auto sm:px-6 lg:px-8">
                 <div class="flex justify-center pt-8 sm:justify-start sm:pt-0">
                     <svg viewBox="0 0 651 192" fill="none" xmlns="http://www.w3.org/2000/svg" class="h-16 w-auto text-gray-700 sm:h-20">
@@ -121,6 +123,31 @@
                             </a>
                         </div>
                     </div>
+
+                    <div class="container mt-5">
+    <h1 class="mb-4">Наши товары</h1>
+    
+    <!-- <div class="row">
+            @forelse($products as $product)
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ $product->title }}</h5>
+                            <p class="card-text text-muted">{{ Str::limit($product->description, 100) }}</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary">{{ number_format($product->price, 2, '.', ' ') }} руб.</span>
+                                <button class="btn btn-sm btn-outline-success">В корзину</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            @empty
+                <div class="col-12">
+                    <p class="alert alert-info">Товаров пока нет.</p>
+                </div>
+            @endforelse
+        </div>
+    </div> -->
 
                     <div class="ml-4 text-center text-sm text-gray-500 sm:text-right sm:ml-0">
                         Laravel v{{ Illuminate\Foundation\Application::VERSION }} (PHP v{{ PHP_VERSION }})

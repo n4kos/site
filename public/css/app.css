@@ -1,0 +1,38 @@
+#carouselExampleCaptions {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.carousel-inner {
+  max-width: 1400px;
+  height: 900px;
+}
+
+.carousel-inner img {
+  width: 100px;
+  height: 1000px;
+}
+
+h1 {
+  font-family: gothic;
+  padding-top: 50px;
+  margin-left: 100px;
+}
+
+.card-title {
+  font-family: gothic;
+  font-size: 2em;
+}
+
+.container-slider {
+  /* display: flex; */
+  justify-content: space-between;
+  margin-left: 100px;
+  margin-right: 100px;
+  /* max-width: 80%; */
+}
+
+.container {
+  background-color: rgb(255, 255, 255);
+  
+}
